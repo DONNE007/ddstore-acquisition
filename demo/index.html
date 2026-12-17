@@ -109,7 +109,7 @@ main{padding-block:24px 40px}
     <div class="reg">
       <div>
         <span class="tag">Masterclass gratuite en direct</span>
-        <h2>Signer 3 clients à 1 500 € en 30 jours, sans prospecter tous les jours</h2>
+        <h2>Signer 3 clients à 1 500 € en 30 jours, sans prospecter tous les jours</h2>
         <ul>
           <li>Le message qui fait venir les bons clients vers vous</li>
           <li>Les 3 étapes d'un appel qui se conclut par un oui</li>
@@ -196,7 +196,7 @@ main{padding-block:24px 40px}
   .chat .cl b{color:var(--orInk)}
   .pop{display:none;margin-top:14px;padding:16px;border-radius:14px;background:color-mix(in srgb,var(--or) 16%,var(--card));border:2px solid var(--or);align-items:center;gap:14px;flex-wrap:wrap}
   .pop.on{display:flex}
-  .pop div{flex:1 1 220px}
+  .pop div{flex:1 1 220px}
   .ctl{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
   </style>
   <div class="view" id="v-live">
@@ -232,8 +232,8 @@ main{padding-block:24px 40px}
   </style>
   <div class="view sale" id="v-vente">
     <span class="tag">Réservé aux participants du live</span>
-    <h2 style="margin-top:10px">Programme Clients Premium : 8 semaines pour remplir votre agenda de clients à 1 500 €</h2>
-    <div class="price"><b>1 497 €</b><span>ou 3 × 549 €</span><s>1 997 € après la fermeture</s></div>
+    <h2 style="margin-top:10px">Programme Clients Premium : 8 semaines pour remplir votre agenda de clients à 1 500 €</h2>
+    <div class="price"><b>1 497 €</b><span>ou 3 × 549 €</span><s>1 997 € après la fermeture</s></div>
     <p class="small" style="margin:0">La page se ferme dans</p>
     <div class="cd" id="cd" aria-live="off"></div>
     <div class="weeks" id="weeks"></div>
@@ -254,8 +254,8 @@ main{padding-block:24px 40px}
   <div class="view" id="v-paiement">
     <div class="pay" id="payf">
       <h2 style="font-size:26px">Finaliser l'inscription</h2>
-      <div class="opt"><input type="radio" name="pl" id="p1" checked><label for="p1"><span>Paiement en 1 fois</span><span>1 497 €</span></label></div>
-      <div class="opt"><input type="radio" name="pl" id="p3"><label for="p3"><span>Paiement en 3 fois</span><span>3 × 549 €</span></label></div>
+      <div class="opt"><input type="radio" name="pl" id="p1" checked><label for="p1"><span>Paiement en 1 fois</span><span>1 497 €</span></label></div>
+      <div class="opt"><input type="radio" name="pl" id="p3"><label for="p3"><span>Paiement en 3 fois</span><span>3 × 549 €</span></label></div>
       <p class="small" style="margin:0">Chez un client, cette étape ouvre Stripe ou GeniusPay. Dans la démo, aucune donnée de paiement n'est demandée.</p>
       <button class="cta" id="paybtn">Simuler le paiement</button>
     </div>
@@ -282,12 +282,12 @@ main{padding-block:24px 40px}
   @media(max-width:520px){.fun div{grid-template-columns:110px 1fr 70px}}
   </style>
   <div class="view" id="v-rapport">
-    <h2 style="font-size:clamp(24px,3vw,34px);font-weight:800">Live du mois : 13 473 € de ventes pour 1 500 € de pub</h2>
+    <h2 style="font-size:clamp(24px,3vw,34px);font-weight:800">Live du mois : 13 473 € de ventes pour 1 500 € de pub</h2>
     <p class="small">Rapport envoyé au coach le lendemain de chaque live. Chiffres d'exemple pour la démo, pas un résultat client.</p>
     <div class="kpi" id="kpi"></div>
     <strong>Le parcours des prospects</strong>
     <div class="fun" id="fun"></div>
-    <p style="margin-top:16px"><strong>Action du mois prochain :</strong> 30 % des inscrits sont venus au live. On teste un rappel vocal WhatsApp à H-1 pour viser 35 %.</p>
+    <p style="margin-top:16px"><strong>Action du mois prochain :</strong> 30 % des inscrits sont venus au live. On teste un rappel vocal WhatsApp à H-1 pour viser 35 %.</p>
   </div>
 </section>
 
@@ -401,7 +401,7 @@ $('#skip').addEventListener('click',()=>{t=Math.max(t,50);drawLive()});
 drawLive();
 
 /* 4. vente */
-const weeks=[['Semaines 1-2','Votre message et votre offre à 1 500 €'],['Semaines 3-4','Le script d\'appel qui se conclut par un oui'],['Semaines 5-6','Le système pour attirer 10 appels par mois'],['Semaines 7-8','Les premiers clients et le suivi']];
+const weeks=[['Semaines 1-2','Votre message et votre offre à 1 500 €'],['Semaines 3-4','Le script d\'appel qui se conclut par un oui'],['Semaines 5-6','Le système pour attirer 10 appels par mois'],['Semaines 7-8','Les premiers clients et le suivi']];
 $('#weeks').innerHTML=weeks.map(w=>'<div><b>'+w[0]+'</b>'+esc(w[1])+'</div>').join('');
 let end=null,cdT=null;
 function startCd(){if(!end){end=Date.now()+72*3600e3;log('Visite de la page de vente par '+name)}if(cdT)return;
@@ -412,10 +412,10 @@ $('#hes').addEventListener('click',()=>{$('#hesmsg').hidden=false;log('Clic sans
 
 /* 5. paiement */
 $('#paybtn').addEventListener('click',()=>{const three=$('#p3').checked;$('#payf').style.display='none';$('#done').classList.add('on');
- log('Paiement simulé : '+(three?'3 × 549 €':'1 497 €'));log('Accès envoyé et ajout au groupe des élèves');log('Relances de vente arrêtées pour '+name)});
+ log('Paiement simulé : '+(three?'3 × 549 €':'1 497 €'));log('Accès envoyé et ajout au groupe des élèves');log('Relances de vente arrêtées pour '+name)});
 
 /* 6. rapport */
-const K=[['1 500 €','budget pub'],['600','inscrits, 2,50 € chacun'],['30 %','des inscrits au live'],['9','ventes à 1 497 €'],['13 473 €','de ventes, environ 9 fois la pub',1]];
+const K=[['1 500 €','budget pub'],['600','inscrits, 2,50 € chacun'],['30 %','des inscrits au live'],['9','ventes à 1 497 €'],['13 473 €','de ventes, environ 9 fois la pub',1]];
 $('#kpi').innerHTML=K.map(k=>'<div'+(k[2]?' class="big"':'')+'><b>'+k[0]+'</b><span>'+k[1]+'</span></div>').join('');
 const F=[['Inscrits',600],['Présents au live',180],['Restés jusqu\'à l\'offre',126],['Page de vente ouverte',95],['Ventes (live, replay, relances)',9]];
 $('#fun').innerHTML=F.map(f=>'<div><span>'+esc(f[0])+'</span><i style="width:'+Math.max(2,f[1]/F[0][1]*100)+'%"></i><em>'+f[1]+'</em></div>').join('');
